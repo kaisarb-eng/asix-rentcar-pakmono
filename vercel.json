@@ -19,7 +19,7 @@
       ]
     },
     {
-      "source": "/(index\\.html)?",
+      "source": "/(index\\.html|sw\\.js|manifest\\.json)?",
       "headers": [
         {
           "key": "Cache-Control",
